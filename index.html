@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RWS | Premium Web Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">RWS<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#order" class="btn-small">Order Now</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your <br><span class="gradient-text">Digital Presence</span></h1>
+            <p>High-performance websites designed for creators and businesses.</p>
+            <a href="#order" class="cta-button">Start a Project</a>
+        </div>
+        <div class="hero-graphic">
+            <div class="blob"></div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <h2>What We Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>UI/UX Design</h3>
+                <p>Clean, intuitive interfaces that convert visitors into customers.</p>
+            </div>
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Fast, responsive, and SEO-optimized coding using modern stacks.</p>
+            </div>
+            <div class="card">
+                <h3>Brand Identity</h3>
+                <p>Consistent visual language to make your brand unforgettable.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <div class="form-container">
+            <h2>Order Your Website</h2>
+            <p>Fill out the details below and I'll get back to you within 24 hours.</p>
+            
+            <form action="https://formspree.io/f/offical.robert.ws@gmail.com" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="_replyto" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                
+                <input type="hidden" name="_next" value="https://yourdomain.com/index.html">
+                
+                <button type="submit" class="cta-button">Send Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 RWS Web Services. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
